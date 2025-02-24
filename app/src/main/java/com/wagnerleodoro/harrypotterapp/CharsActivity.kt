@@ -91,7 +91,6 @@ class CharsActivity : AppCompatActivity(), SpinnerManager.SpinnerItemSelectedLis
                 val response = repository.getCharacters()
                 if (response.isSuccessful) {
                     val characters = response.body()
-                    Log.d("Chars", "Characters: $characters")
                     if (characters != null) {
                         spinnerManager.setupSpinner(characters)
                     }

@@ -43,7 +43,6 @@ class StaffActivity : AppCompatActivity() {
                 val response = repository.getStaff()
                 if (response.isSuccessful) {
                    val staffResponse = response.body()
-                    Log.d("Staff", "Staff: $staffResponse")
                     if (staffResponse != null) {
                        val staff = staffResponse.map { char ->
                            Staff(id = char.id, name = char.name, image = char.image)
