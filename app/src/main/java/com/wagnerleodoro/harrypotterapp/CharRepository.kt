@@ -11,9 +11,16 @@ class CharRepository(private val apiService: HarryPotterApi) {
         }
     }
 
-    suspend fun getStaff(): Response<List<Char>> {
+    suspend fun getStaff(): Response<List<Staff>> {
         return withContext(Dispatchers.IO) {
             apiService.getStaff()
         }
     }
+
+    suspend fun getStudents(house: String): Response<List<Student>> {
+        return withContext(Dispatchers.IO) {
+            apiService.getStudents(house)
+        }
+    }
+
 }

@@ -4,4 +4,6 @@
     <string name="selecione_um_personagem">Selecione um personagem</string>
     <string name="voltar">Voltar</string>
     <string name="professores">Professores</string>
+    <string name="estudantes">Estudantes</string>
+    <string name="todos">Todos</string>
 </resources>
