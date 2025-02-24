@@ -6,8 +6,14 @@ import retrofit2.Response
 
 class CharRepository(private val apiService: HarryPotterApi) {
     suspend fun getCharacters(): Response<List<Char>> {
-        return withContext(Dispatchers.IO){
+        return withContext(Dispatchers.IO) {
             apiService.getCharacters()
+        }
+    }
+
+    suspend fun getStaff(): Response<List<Char>> {
+        return withContext(Dispatchers.IO) {
+            apiService.getStaff()
         }
     }
 }

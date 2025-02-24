@@ -10,11 +10,13 @@ import com.google.android.material.chip.Chip
 
 class MainActivity : AppCompatActivity() {
     private lateinit var chipBtnChar: Chip
+    private lateinit var chipBtnStaff: Chip
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.staff_actvity)) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
@@ -22,6 +24,12 @@ class MainActivity : AppCompatActivity() {
         chipBtnChar = findViewById(R.id.chipBtnChar)
         chipBtnChar.setOnClickListener {
             val intent = Intent(this, CharsActivity::class.java)
+            startActivity(intent)
+        }
+
+        chipBtnStaff = findViewById(R.id.chipBtnStaff)
+        chipBtnStaff.setOnClickListener {
+            val intent = Intent(this, StaffActivity::class.java)
             startActivity(intent)
         }
     }
