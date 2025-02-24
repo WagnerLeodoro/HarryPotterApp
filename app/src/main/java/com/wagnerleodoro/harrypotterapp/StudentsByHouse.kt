@@ -20,8 +20,6 @@ class StudentsByHouse : AppCompatActivity() {
     private lateinit var warning: TextView
     private lateinit var radioGroup: RadioGroup
 
-    private val students = mutableListOf<Student>()
-
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
