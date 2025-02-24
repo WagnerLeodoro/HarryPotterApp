@@ -13,6 +13,7 @@
         android:id="@+id/textView"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
         android:padding="12dp"
         android:textSize="44sp"
         android:textAlignment="center"
@@ -23,31 +24,31 @@
         android:id="@+id/radioGroup"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="24dp">
+        android:layout_margin="24dp">
 
         <RadioButton
             android:id="@+id/rbGryffindor"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Gryffindor" />
+            android:text="@string/gryffindor" />
 
         <RadioButton
             android:id="@+id/rbRevenclaw"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Ravenclaw" />
+            android:text="@string/ravenclaw" />
 
         <RadioButton
             android:id="@+id/rbHufflepuff"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Hufflepuff" />
+            android:text="@string/hufflepuff" />
 
         <RadioButton
             android:id="@+id/rbSlytherin"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Slytherin" />
+            android:text="@string/slytherin" />
 
         <RadioButton
             android:id="@+id/rbAll"

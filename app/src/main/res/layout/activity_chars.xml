@@ -13,12 +13,13 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
+        android:layout_marginTop="24dp"
         android:padding="12dp">
 
         <com.google.android.material.chip.Chip
             android:id="@+id/chipBtnBack"
             android:layout_width="wrap_content"
-            android:layout_height="match_parent"
+            android:layout_height="60dp"
             android:padding="12dp"
             android:text="@string/voltar"
             app:chipIcon="@drawable/arrow_back" />
@@ -40,8 +41,7 @@
         android:id="@+id/spinner"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:padding="8dp"
-        tools:listitem="@layout/char_item" />
+        android:padding="12dp"/>
 
     <ProgressBar
         android:id="@+id/progressBar"
@@ -70,12 +70,14 @@
 
     <ScrollView
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
+        android:layout_height="match_parent"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp">
 
         <TableLayout
             android:id="@+id/tableCharInfo"
             android:layout_width="match_parent"
-            android:layout_height="match_parent"
+            android:layout_height="wrap_content"
             android:stretchColumns="2">
 
             <TableRow

@@ -6,4 +6,8 @@
     <string name="professores">Professores</string>
     <string name="estudantes">Estudantes</string>
     <string name="todos">Todos</string>
+    <string name="gryffindor">Gryffindor</string>
+    <string name="ravenclaw">Ravenclaw</string>
+    <string name="hufflepuff">Hufflepuff</string>
+    <string name="slytherin">Slytherin</string>
 </resources>
