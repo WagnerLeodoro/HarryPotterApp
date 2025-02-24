@@ -12,6 +12,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var chipBtnChar: Chip
     private lateinit var chipBtnStaff: Chip
     private lateinit var chipBtnHouse: Chip
+    private lateinit var chipBtnExt: Chip
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -38,6 +39,11 @@ class MainActivity : AppCompatActivity() {
         chipBtnHouse.setOnClickListener {
             val intent = Intent(this, StudentsByHouse::class.java)
             startActivity(intent)
+        }
+
+        chipBtnExt = findViewById(R.id.chipBtnExt)
+        chipBtnExt.setOnClickListener {
+            finish()
         }
     }
 }
