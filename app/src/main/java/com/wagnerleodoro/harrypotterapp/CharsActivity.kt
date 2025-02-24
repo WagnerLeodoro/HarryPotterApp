@@ -106,7 +106,11 @@ class CharsActivity : AppCompatActivity(), SpinnerManager.SpinnerItemSelectedLis
 
     override fun onItemSelected(selectedChar: Char) {
         tvCharName.text = selectedChar.name
-        Picasso.get().load(selectedChar.image).into(imageView)
+        if (!selectedChar.image.isNullOrEmpty()) {
+            Picasso.get().load(selectedChar.image).into(imageView)
+        } else {
+            imageView.setImageResource(R.drawable.characters)
+        }
         etSpecie.setText(selectedChar.species)
         etGender.setText(selectedChar.gender)
         etHouse.setText(selectedChar.house)
@@ -117,13 +121,4 @@ class CharsActivity : AppCompatActivity(), SpinnerManager.SpinnerItemSelectedLis
         cbIsStudent.isChecked = selectedChar.hogwartsStudent
         cbIsNotStudent.isChecked = !selectedChar.hogwartsStudent
     }
-//    private fun showProgressBar() {
-//        progressBar.visibility = View.VISIBLE
-//        charContent.visibility = View.GONE
-//    }
-//
-//    private fun hideProgressBar() {
-//        progressBar.visibility = View.GONE
-//        charContent.visibility = View.VISIBLE
-//    }
 }
